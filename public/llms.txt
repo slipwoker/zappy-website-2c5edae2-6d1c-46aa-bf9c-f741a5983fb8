@@ -1,0 +1,79 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+מגשי פירות מעוצבים ומרהיבים לכל אירוע, עם משלוח חינם לכל רחבי ירושלים. בחרו מתוך שלושה גדלים ותנו מתנה שתיזכר לאורך זמן. הזמינו עכשיו!
+
+### אירועים ומשלוחים
+https://example.com/occasions-delivery
+חגיגות, מתנות ואירועים מכל סוג מקבלים צבע וטעם עם מגשי הפירות המעוצבים שלנו. משלוח חינם לתושבי ירושלים — הזמינו את המגש המושלם לאירוע שלכם היום!
+
+### אודות
+https://example.com/about
+פרי ירושלמי נולד מאהבה לעיר, לפירות טריים ולאומנות העיצוב. הכירו את הצוות שמכין בידיים כל מגש בהתאמה אישית, ותבינו למה תושבי ירושלים בוחרים בנו שוב ושוב.
+
+### צור קשר
+https://example.com/contact
+רוצים להזמין מגש פירות מעוצב לאירוע הקרוב? צרו קשר עם פרי ירושלמי עכשיו ונדאג שהמשלוח יגיע אליכם בזמן, טרי ומרהיב. אנחנו כאן בשבילכם!
+
+### Products
+https://example.com/products
+המוצרים שלנו - פרי ירושלמי
+
+### Cart
+https://example.com/cart
+עגלת הקניות שלך
+
+### Checkout
+https://example.com/checkout
+תשלום
+
+### Login
+https://example.com/login
+התחברות לקוחות
+
+### Account
+https://example.com/account
+החשבון שלי
+
+### Order Success
+https://example.com/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - פרי ירושלמי
+
+### Category
+https://example.com/category/:slug
+מוצרים - פרי ירושלמי
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
